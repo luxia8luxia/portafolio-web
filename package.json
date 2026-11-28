@@ -1,7 +1,7 @@
 {
   "name": "portafolio-web",
-  "description": "Plantilla de portafolio para la asignatura de Apps y arte Multimedia.",
-  "author": "Lucía Gómez"
+  "description": "Plantilla de 'portafolio' para la asignatura de Apps y arte Multimedia.",
+  "author": "Lucía Gómez",
   "private": true,
   "version": "0.0.0",
   "type": "module",
