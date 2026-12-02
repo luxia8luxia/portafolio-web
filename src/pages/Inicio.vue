@@ -29,7 +29,7 @@ const router = useRouter()
   position: relative;
   width: 100%;
   height: 60vh;       
-  background: url('/img/tira-caras.png') center / cover no-repeat;
+  background: url('/img/tira-caras.png')t;
   display: flex;
   align-items: center;
   justify-content: center;

@@ -1,14 +1,21 @@
 <script setup lang="ts">
 import { useRouter } from 'vue-router'
+import { House } from 'lucide-vue-next'
 const router = useRouter()
 </script>
 
+
 <template>
   <header class="cabecera">
-    <button class="inicio" @click="router.push('/')">🏠 inicio</button>
+    <button class="inicio" @click="router.push('/')">
+      <House class="icono" />
+      inicio
+    </button>
     <div class="tira-caras"></div>
   </header>
 </template>
+
+
 
 <style scoped>
 .cabecera {
@@ -26,5 +33,12 @@ const router = useRouter()
   font-weight: bold;
   color: #0b2a5b;
   cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.icono {
+  width: 18px;
+  height: 18px;
 }
 </style>

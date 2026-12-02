@@ -13,7 +13,6 @@ const valor = computed(() => route.params.valor as string)
 const filtrados = computed(() =>
   personajes.filter((p) => {
     const campo = p.etiquetas[tipo.value]
-    // idioma puede ser un array ("Hawaiano, Japonés, Árabe")
     if (Array.isArray(campo)) return campo.includes(valor.value)
     return String(campo) === valor.value
   })

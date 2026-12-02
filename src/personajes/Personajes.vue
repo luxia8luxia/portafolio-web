@@ -30,9 +30,7 @@ const filtrados = computed(() => {
 <template>
   <Cabecera />
   <main class="personajes">
-    <h1 class="titulo">personajes</h1>
-
-    <p v-if="filtrados.length === 0" class="vacio">no hay personajes con ese filtro</p>
+    <h1 class="titulo">personajes</h1>>
 
     <div class="rejilla">
       <TarjetaPersonaje

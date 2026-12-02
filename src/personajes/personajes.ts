@@ -84,7 +84,7 @@ export const personajes: Personaje[] = [
     imagen: "/img/Cath-removebg-preview.png",
     mtbi: "ISFJ",
     etiquetas: {
-      genero: "Ello/lo, Elle/le",
+      genero: "Él/lo, Elle/le",
       origen: "Iwo",
       idioma: "Japonés, Español",
       edad: "23 años"
